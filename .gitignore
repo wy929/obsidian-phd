@@ -1,0 +1,9 @@
+Assets/PDFs/
+Assets/HTMLs/
+*.pdf
+*.html
+.DS_Store
+.trash/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+*.icloud
