@@ -1,0 +1,74 @@
+## Sources Configuration
+## Claude reads this file to know where and what to search.
+## You can add/remove entries anytime.
+
+arxiv:
+  categories:
+    - cs.CV          # Computer Vision and Pattern Recognition
+    - cs.LG          # Machine Learning
+    - cs.AI          # Artificial Intelligence
+    - stat.ML        # Statistics - Machine Learning
+    - eess.IV        # Image and Video Processing
+    - physics.ao-ph  # Atmospheric and Oceanic Physics
+
+sources:
+  papers:
+    - arxiv
+    - semantic_scholar
+    - papers_with_code
+    - huggingface_papers
+  blogs:
+    - meta_ai          # https://ai.meta.com/blog/
+    - google_research   # https://research.google/blog/
+    - deepmind          # https://deepmind.google/discover/blog/
+    - bair              # https://bair.berkeley.edu/blog/
+    - ecmwf             # https://www.ecmwf.int/en/about/media-centre/news
+    - nasa_earthdata    # https://www.earthdata.nasa.gov/news/blog
+    - noaa              # https://www.noaa.gov/news
+  newsletters:
+    - alphasignal       # https://alphasignal.ai/
+    - tldr_ai           # https://tldr.tech/ai
+
+conferences:
+  ml:
+    - NeurIPS
+    - ICML
+    - ICLR
+  vision:
+    - CVPR
+    - ICCV
+    - ECCV
+  nlp:
+    - ACL
+    - EMNLP
+    - NAACL
+  remote_sensing:
+    - IGARSS
+    - AGU
+    - EGU
+  general_ai:
+    - AAAI
+    - IJCAI
+    - AISTATS
+
+keywords:
+  - contrastive learning
+  - self-supervised learning
+  - slot attention
+  - object-centric learning
+  - weather forecasting ML
+  - remote sensing foundation model
+  - representation learning
+  - domain adaptation
+
+tags:
+  - contrastive-learning
+  - self-supervised
+  - object-centric
+  - weather-ml
+  - remote-sensing
+  - vision
+  - time-series
+  - foundation-model
+  - domain-adaptation
+  - representation-learning

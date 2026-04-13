@@ -1,0 +1,13 @@
+
+/* For a full overview of styling options, see https://js.cytoscape.org/#style */
+
+/* Show aliases as node label for paper notes */
+node[aliases] {
+  label: data(aliases);
+}
+
+node {
+  font-size: 12;
+  text-wrap: wrap;
+  text-max-width: 100;
+}

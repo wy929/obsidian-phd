@@ -1,0 +1,4 @@
+- [[2305.11281] SlotDiffusion: Object-Centric Generative Modeling with Diffusion Models](https://arxiv.org/abs/2305.11281)
+- [[2506.10778] SlotPi: Physics-informed Object-centric Reasoning Models](https://arxiv.org/abs/2506.10778)
+- [[2006.15055] Object-Centric Learning with Slot Attention](https://arxiv.org/abs/2006.15055)
+- [[2210.05861] SlotFormer: Unsupervised Visual Dynamics Simulation with Object-Centric Models](https://arxiv.org/abs/2210.05861)
